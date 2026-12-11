@@ -16,7 +16,7 @@ Open a terminal or switch to a text-only TTY, install the lightweight TUI runtim
 
 ```bash
 sudo zypper in -y git python3-newt newt python3-PyYAML && \
-git clone https://github.com && \
+git clone https://github.com/Trodskovich/Init_TW_KDE_Plasma.git && \
 cd Init_TW_KDE_Plasma/src && \
 sudo python3 init_tw_kde_plasma.py
 ```
