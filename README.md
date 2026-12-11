@@ -10,12 +10,15 @@ An interactive, text-based **TUI (Text User Interface) deployment utility** desi
 
 ---
 
-## ⚡ Quick Start One-Liner
+## ⚡ Quick Start
 
 Open a terminal or switch to a text-only TTY, install the lightweight TUI runtime dependencies, and run the initializer as **root**:
 
 ```bash
-sudo zypper in -y python3-newt newt python3-PyYAML && sudo python3 init_tw_kde_plasma.py
+sudo zypper in -y git python3-newt newt python3-PyYAML && \
+git clone https://github.com && \
+cd Init_TW_KDE_Plasma/src && \
+sudo python3 init_tw_kde_plasma.py
 ```
 
 ---
