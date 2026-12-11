@@ -1,0 +1,17 @@
+[project]
+name = "init-tw"
+version = "0.1.0"
+description = "openSUE Tumbleweed Initialisation Script"
+readme = "README.md"
+authors = [
+    { name = "sam", email = "trodskovich@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+init-tw = "init_tw:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
