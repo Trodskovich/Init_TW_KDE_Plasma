@@ -9,16 +9,14 @@
 An interactive, text-based **TUI (Text User Interface) deployment utility** designed for field technicians and power users to instantly initialize fresh openSUSE Tumbleweed KDE Plasma desktop installations. Driven entirely by an external YAML configuration profile, it streamlines software installation, enables systemd timers, configures antivirus protection, and tunes pro-audio environments.
 
 ---
-
-## ⚡ Quick Start
+![](assets/Tui-Preview.png)
+---
+## ⚡ Quick Start One-Liner
 
 Open a terminal or switch to a text-only TTY, install the lightweight TUI runtime dependencies, and run the initializer as **root**:
 
 ```bash
-sudo zypper in -y git python3-newt newt python3-PyYAML && \
-git clone https://github.com/Trodskovich/Init_TW_KDE_Plasma.git && \
-cd Init_TW_KDE_Plasma/src && \
-sudo python3 init_tw_kde_plasma.py
+sudo zypper in -y python3-newt newt python3-PyYAML && sudo python3 init_tw_kde_plasma.py
 ```
 
 ---
